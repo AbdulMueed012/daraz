@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daraz Page</title>
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 100px;
+}
+
+/* NAVBAR */
+.box {
+    background-color: rgb(255, 153, 0);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+}
+
+.logo {
+    height: 50px;
+}
+
+/* HEADING */
+#Flash {
+    text-align: center;
+    margin: 20px 0;
+    color: #333;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* FLEX LAYOUT */
+.main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* CARD */
+.card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    overflow: hidden;
+    text-align: center;
+    width: 220px;
+    transition: 0.4s;
+    position: relative;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* IMAGE */
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+/* BADGE */
+.badge {
+    background-color: red;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* DETAILS */
+.details {
+    padding: 10px;
+}
+
+.details .price {
+    color: rgb(255, 153, 0);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.details .rating {
+    color: gold;
+}
+
+/* BUTTON */
+button {
+    background-color: orange;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: darkorange;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .box {
+        height: 80px;
+    }
+    body {
+        padding-top: 80px;
+    }
+    #Flash {
+        font-size: 22px;
+    }
+    .logo {
+        height: 40px;
+    }
+    .card {
+        width: 90%;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="box">
+    <img class="logo" src="https://lzd-img-global.slatic.net/us/domino/3b870cb043c7f8a9741cbf66329e294e.png" alt="Daraz Logo">
+</div>
+
+<h2 id="Flash">BIGGEST SALE OF THE YEAR</h2>
+
+<!-- PRODUCTS -->
+<div class="main">
+
+<!-- 1 -->
+<div class="card">
+    <div class="badge">-25%</div>
+    <img src="https://qmart.pk/wp-content/uploads/2024/11/Apple-iPhone-16-Qmart-3-removebg-preview-1.png" alt="iPhone 16">
+    <div class="details">
+        <p><b>iPhone 16</b></p>
+        <p class="price">Rs. 279,999</p>
+        <p class="rating">⭐⭐⭐</p>
+        <button>Buy Now</button>
+    </div>
+</div>
+
+<!-- 2 -->
+<div class="card">
+    <div class="badge">-25%</div>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRl8CiYJYkHFUvZbCKSFka9PMCcSuDcu3rz8g&s" alt="iPhone 16 Pro Max">
+    <div class="details">
+        <p><b>iPhone 16 Pro Max</b></p>
+        <p class="price">Rs. 449,999</p>
+        <p class="rating">⭐⭐⭐⭐</p>
+        <button>Buy Now</button>
+    </div>
+</div>
+
+<!-- 3 -->
+<div class="card">
+    <div class="badge">-25%</div>
+    <img src="https://appleshop.com.pk/wp-content/uploads/2025/09/iphone-17-pro-finish-select-202509-6-3inch-deepblue2.png" alt="iPhone 17 Pro Max">
+    <div class="details">
+        <p><b>iPhone 17 Pro Max</b></p>
+        <p class="price">Rs. 674,999</p>
+        <p class="rating">⭐⭐⭐⭐⭐</p>
+        <button>Buy Now</button>
+    </div>
+</div>
+
+<!-- 4 -->
+<div class="card">
+    <div class="badge">-25%</div>
+    <img src="https://salamtec.pk/wp-content/uploads/2025/10/2-10.png" alt="">
+    <div class="details">
+        <p><b>iPhone 17 Air</b></p>
+        <p class="price">Rs. 479,999</p>
+        <p class="rating">⭐⭐⭐⭐</p>
+        <button>Buy Now</button>
+    </div>
+</div>
+
+<!-- 5 -->
+<div class="card">
+    <div class="badge">-30%</div>
+    <div class="details">
+        <img src="https://cubeonline.pk/cdn/shop/files/Samsung-Galaxy-S24-Ultra-Titanium-Gray-6_1024x1024.jpg?v=1708499718" alt="">
+        <p><b>Samsung S24 Ultra</b></p>
+        <p class="price">Rs. 389,999</p>
+        <p class="rating">⭐⭐⭐⭐⭐</p>
+        <button>Buy Now</button>
+    </div>
+</div>
+
+<!-- 6 -->
+<div class="card">
+    <div class="badge">-20%</div>
+    <div class="details">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoPq8hngk8R-Q2S2NGOkuza8-xVH3HkAIF5g&s" alt="">
+        <p><b>Xiaomi 14 Pro</b></p>
+        <p class="price">Rs. 214,999</p>
+        <p class="rating">⭐⭐⭐⭐</p>
+        <button>Buy Now</button>
+    </div>
+</div>
+
+<!-- 7 -->
+<div class="card">
+    <div class="badge">-35%</div>
+    <img src="https://www.dxomark.com/wp-content/uploads/medias/post-157488/Google-Pixel-8-Pro-2-featured-image-packshot-review-Recovered.jpg" alt="Google Pixel 8 Pro">
+    <div class="details">
+        <p><b>Google Pixel 8 Pro</b></p>
+        <p class="price">Rs. 259,999</p>
+        <p class="rating">⭐⭐⭐⭐⭐</p>
+        <button>Buy Now</button>
+    </div>
+</div>
+
+<div class="card">
+    <div class="badge">-40%</div>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg9UBgX75FikxMKVkAjWbp6VLdrDLzr_5otA&s" alt="OnePlus 12">
+    <div class="details">
+        <p><b>OnePlus 12</b></p>
+        <p class="price">Rs. 189,999</p>
+        <p class="rating">⭐⭐⭐⭐</p>
+        <button>Buy Now</button>
+    </div>
+</div>
+
+<!-- 21 -->
+<div class="card">
+    <div class="badge">-25%</div>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLb8EjFeY8QNXp3620i71Wy2J4fvtHFKV44Q&s" alt="">
+
+    <div class="details">
+        <p><b>Samsung Note 10 plus</b></p>
+        <p class="price">Rs. 189,999</p>
+        <p class="rating">⭐⭐⭐⭐⭐</p>
+        <button>Buy Now</button>
+    </div>
+</div>
+
+<!-- 22 -->
+<div class="card">
+    <div class="badge">-30%</div>
+    <img src="https://priceinall.com/wp-content/uploads/2024/09/Infinix-Zero-40-Moving-Titanium-color.jpg" alt="Infinix Zero 60">
+    <div class="details">
+        <p><b>Infinix Zero 60</b></p>
+        <p class="price">Rs. 119,999</p>
+        <p class="rating">⭐⭐⭐⭐</p>
+        <button>Buy Now</button>
+    </div>
+</div>
+
+
+</div> <!-- END MAIN -->
+
+</body>
+</html>
